@@ -1,5 +1,5 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><meta name="theme-color" content="#c8bf9d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="DOT/32"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png"><title>DOT/32 — レトロ通信端末</title><style>
-:root{color-scheme:light;--shell:#d5cbb0;--edge:#a09577;--bezel:#363e34;--lcd:#adbf8b;--lcd-light:#c4d49f;--ink:#26391f;--muted:#45583a;--line:#73865b;--button:#434f43;--accent:#80445c;--danger:#842b24;--app-height:100dvh;}
+:root{color-scheme:light;--shell:#d5cbb0;--edge:#a09577;--bezel:#363e34;--lcd:#adbf8b;--lcd-light:#c4d49f;--ink:#26391f;--muted:#45583a;--line:#73865b;--button:#434f43;--accent:#80445c;--danger:#842b24;--app-height:100vh;}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{background:#53594b;color:#3d3b30;font:15px/1.35 system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;touch-action:manipulation;white-space:nowrap;border:1px solid #30392f;border-radius:7px;background:linear-gradient(#566356,var(--button));color:#f7f4e7;box-shadow:0 3px 0 #2d372d;padding:6px 13px;font-weight:700;min-height:38px}button:active{transform:translateY(2px);box-shadow:0 1px 0 #2d372d}button:disabled{opacity:.43;cursor:default}button.primary{background:linear-gradient(#a06176,var(--accent));border-color:#5b3043;box-shadow:0 3px 0 #5b3043}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #7c3552;outline-offset:1px} [hidden]{display:none!important}
 main{height:100vh;height:var(--app-height);width:100%;padding:max(9px,env(safe-area-inset-top)) max(9px,env(safe-area-inset-right)) max(9px,env(safe-area-inset-bottom)) max(9px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:center;overflow:hidden}
 .device{width:min(100%,1120px);height:min(100%,760px);display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:12px;background:linear-gradient(150deg,#e1d8bf,var(--shell) 55%,#c5bb9c);border:2px solid #8e856b;border-radius:26px;padding:18px;box-shadow:0 12px 32px #252b2470,inset 0 2px 1px #ffffff90,inset 0 -3px 1px #9e9376;min-height:0;min-width:0}
@@ -12,7 +12,15 @@ dialog{width:min(90vw,700px);max-height:85vh;max-height:85dvh;padding:0;border:3
 @media(max-height:620px){.device{padding:8px;gap:7px}.topbar .brand p{display:none}.brand h1{font-size:25px}.screen-wrap{padding:5px;gap:4px}.screen{padding:5px}.tabs button{min-height:33px;padding:4px}.panel{padding:6px;gap:4px}.actions button,.keyrow button{min-height:32px;padding:4px 6px}.keyrow input{height:32px}.foot-buttons button{min-height:30px}.screen-head{font-size:9px}.foot-status{font-size:9px}.status{max-height:23px}}
 @media(max-height:440px){main{padding:3px}.device{padding:5px;gap:4px;border-radius:12px}.brand h1{font-size:22px}.screen-head{display:none}.screen-wrap{grid-template-rows:minmax(0,1fr);padding:4px}.mode{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:5px}.panel{overflow:auto}.actions{flex-wrap:wrap}.actions button{min-height:30px;font-size:11px}.keyrow{flex-wrap:wrap}.keyrow label{font-size:10px}.keyrow input{min-width:45px}.foot-buttons button{min-height:28px}.tabs button{min-height:30px}.status{max-height:22px}textarea{min-height:36px}}
 @media(max-width:350px){.foot-status{display:none}.actions button{font-size:11px}.keyrow label{font-size:10px}.screen-head span:last-child{display:none}}
-.size-select{display:flex;align-items:center;gap:5px;white-space:nowrap}.size-select select{font:inherit;color:#26391f;background:#c4d49f;border:1px solid #75865d;border-radius:4px;padding:3px 5px;min-height:25px}.glyph canvas{width:45px;height:45px}.glyph canvas.legacy{width:40px;height:40px}@media(max-height:440px){.screen-head{display:flex}.screen-wrap{grid-template-rows:auto minmax(0,1fr)}.size-select select{min-height:22px;padding:1px 3px}}@media(max-width:350px){.screen-head span:last-child{display:inline}.screen-head{font-size:8px}}.dict-groups{display:block;margin-top:12px}.dict-group{margin:0 0 17px}.dict-group h3{font-size:13px;margin:0 0 6px;padding-bottom:4px;border-bottom:1px solid #75865d}.dict-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(51px,1fr));gap:5px}.dict-grid .glyph{min-width:0;padding:4px 1px}.dict-grid .glyph span{white-space:normal;text-align:center;overflow-wrap:anywhere}.dict-grid .glyph canvas{width:45px;height:45px}.dict-grid .glyph canvas.legacy{width:40px;height:40px}.size-select select{max-width:135px}@media(max-width:380px){.size-select select{max-width:112px}}</style></head><body><main><div class="device"><header class="topbar"><div class="brand"><h1>DOT/32</h1><p>PORTABLE DOT COMMUNICATOR</p></div><div class="top-right"><div class="power"><span class="led"></span>POWER</div><div class="speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></header>
+.size-select{display:flex;align-items:center;gap:5px;white-space:nowrap}.size-select select{font:inherit;color:#26391f;background:#c4d49f;border:1px solid #75865d;border-radius:4px;padding:3px 5px;min-height:25px}.glyph canvas{width:45px;height:45px}.glyph canvas.legacy{width:40px;height:40px}@media(max-height:440px){.screen-head{display:flex}.screen-wrap{grid-template-rows:auto minmax(0,1fr)}.size-select select{min-height:22px;padding:1px 3px}}@media(max-width:350px){.screen-head span:last-child{display:inline}.screen-head{font-size:8px}}.dict-groups{display:block;margin-top:12px}.dict-group{margin:0 0 17px}.dict-group h3{font-size:13px;margin:0 0 6px;padding-bottom:4px;border-bottom:1px solid #75865d}.dict-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(51px,1fr));gap:5px}.dict-grid .glyph{min-width:0;padding:4px 1px}.dict-grid .glyph span{white-space:normal;text-align:center;overflow-wrap:anywhere}.dict-grid .glyph canvas{width:45px;height:45px}.dict-grid .glyph canvas.legacy{width:40px;height:40px}.size-select select{max-width:135px}@media(max-width:380px){.size-select select{max-width:112px}}
+/* Keep the full terminal at its normal size while the software keyboard overlays it.
+   The extra scroll area exists only during keyboard use. */
+@supports (height:100svh){:root{--app-height:100svh}}
+html.keyboard-open{overflow-y:auto;overflow-x:hidden}
+html.keyboard-open body{height:auto;min-height:100%;overflow:visible}
+html.keyboard-open body::after{content:"";display:block;height:var(--keyboard-inset,0px);pointer-events:none}
+
+</style></head><body><main><div class="device"><header class="topbar"><div class="brand"><h1>DOT/32</h1><p>PORTABLE DOT COMMUNICATOR</p></div><div class="top-right"><div class="power"><span class="led"></span>POWER</div><div class="speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></header>
 <nav class="tabs" role="tablist" aria-label="変換モード"><button id="tab-enc" role="tab" aria-selected="true" aria-controls="enc">送信 / 暗号化</button><button id="tab-dec" role="tab" aria-selected="false" aria-controls="dec">受信 / 復号</button></nav>
 <div class="screen-wrap"><div class="screen-head"><span>DOT MATRIX / <span id="matrixSize">15×15</span></span><span><label class="size-select">文字表 <select id="sizeMode" aria-label="文字表サイズ"><option value="ryo" selected>15×15 両国 v2.3</option><option value="15">15×15 v2.1</option><option value="15old">15×15 v2.0</option><option value="10">10×10 旧版</option></select></label></span></div><div class="screen"><div id="runtimeWarning" class="runtime">変換機能が起動していません。HTMLプレビューではなく、JavaScriptが動くブラウザで開いてください。</div>
 <section class="mode" id="enc" role="tabpanel" aria-labelledby="tab-enc"><div class="panel"><div class="fieldhead"><label class="fieldlabel" for="plain">送信する文章</label><span class="count" id="plainCount">0文字</span></div><textarea id="plain" placeholder="かな・英数字・記号・一部漢字" spellcheck="false"></textarea><div class="keyrow"><label for="encKey">数字の鍵</label><input id="encKey" type="text" inputmode="numeric" autocomplete="off" value="0" maxlength="128"><button id="randomKey" type="button">鍵を生成</button></div><div class="actions"><button class="primary" id="encode">暗号化</button><button id="clearEnc">クリア</button><button id="exampleEnc">例文</button></div><div id="encError" class="error status" role="alert"></div></div>
@@ -67,7 +75,34 @@ function openExtra(kind){
  if(!d.open)d.showModal();
 }
 $('showDots').onclick=()=>openExtra('dots');$('showDictBtn').onclick=()=>openExtra('dict');$('showHelp').onclick=()=>openExtra('help');$('closeExtra').onclick=()=>$('extraDialog').close();
-// Keep the visible application within the viewport when the software keyboard is open.
-if(window.visualViewport){const fit=()=>document.documentElement.style.setProperty('--app-height',Math.round(window.visualViewport.height)+'px');window.visualViewport.addEventListener('resize',fit);fit();}
+// The visual viewport reports keyboard occlusion, not the terminal's height.
+if(window.visualViewport){
+ const vv=window.visualViewport,root=document.documentElement,main=document.querySelector('main');
+ let wasOpen=false,frame=0;
+ function editable(el){return el&&main.contains(el)&&el.matches('textarea:not([readonly]),input:not([readonly])');}
+ function syncKeyboard(){
+  frame=0;
+  const active=document.activeElement;
+  const inset=Math.max(0,main.clientHeight-vv.height);
+  const open=editable(active)&&Math.abs(vv.scale-1)<0.05&&inset>120;
+  root.classList.toggle('keyboard-open',open);
+  if(open){
+   root.style.setProperty('--keyboard-inset',Math.ceil(inset)+'px');
+   const r=active.getBoundingClientRect(),top=vv.offsetTop,bottom=top+vv.height;
+   if(r.top+Math.min(r.height,44)>bottom-12)window.scrollBy(0,r.top+Math.min(r.height,44)-bottom+16);
+   else if(r.bottom<top+12)window.scrollBy(0,r.top-top-16);
+  }else{
+   root.style.removeProperty('--keyboard-inset');
+   if(wasOpen)window.scrollTo(0,0);
+  }
+  wasOpen=open;
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(syncKeyboard);}
+ vv.addEventListener('resize',schedule);
+ window.addEventListener('resize',schedule);
+ document.addEventListener('focusin',schedule);
+ document.addEventListener('focusout',schedule);
+ schedule();
+}
 
 </script><script>if ('serviceWorker' in navigator && (location.protocol==='https:' || location.hostname==='localhost' || location.hostname==='127.0.0.1')) { window.addEventListener('load', function(){navigator.serviceWorker.register('./sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(){document.getElementById('offlineStatus').textContent='オフライン利用可'}).catch(function(){document.getElementById('offlineStatus').textContent='オンライン利用可'})});}</script></body></html>
